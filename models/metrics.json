@@ -1,0 +1,43 @@
+{
+  "dataset": {
+    "rows": 3000,
+    "features": 10,
+    "target_default_rate": 0.304,
+    "test_size": 750,
+    "data_type": "synthetic prototype data"
+  },
+  "logistic_regression": {
+    "accuracy": 0.768,
+    "precision": 0.595,
+    "recall": 0.741,
+    "f1": 0.66,
+    "roc_auc": 0.858,
+    "confusion_matrix": [
+      [
+        407,
+        115
+      ],
+      [
+        59,
+        169
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 0.8,
+    "precision": 0.656,
+    "recall": 0.719,
+    "f1": 0.686,
+    "roc_auc": 0.842,
+    "confusion_matrix": [
+      [
+        436,
+        86
+      ],
+      [
+        64,
+        164
+      ]
+    ]
+  }
+}

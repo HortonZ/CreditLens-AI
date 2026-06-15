@@ -1,0 +1,92 @@
+{
+  "age": {
+    "label": "Age",
+    "mean": 38.5507,
+    "std": 10.5192,
+    "p10": 24.0,
+    "p90": 52.0,
+    "logistic_coefficient": -0.00572077,
+    "random_forest_importance": 0.04529743
+  },
+  "annual_income": {
+    "label": "Annual income",
+    "mean": 83631.7277,
+    "std": 38508.1264,
+    "p10": 42496.266,
+    "p90": 137150.128,
+    "logistic_coefficient": -1.973e-05,
+    "random_forest_importance": 0.10475926
+  },
+  "debt_to_income": {
+    "label": "Debt-to-income ratio",
+    "mean": 0.2954,
+    "std": 0.1522,
+    "p10": 0.105,
+    "p90": 0.502,
+    "logistic_coefficient": 5.51667821,
+    "random_forest_importance": 0.19533349
+  },
+  "credit_utilisation": {
+    "label": "Credit utilisation",
+    "mean": 0.377,
+    "std": 0.195,
+    "p10": 0.1269,
+    "p90": 0.646,
+    "logistic_coefficient": 4.79163615,
+    "random_forest_importance": 0.25467117
+  },
+  "delinquencies_12m": {
+    "label": "Delinquencies in last 12 months",
+    "mean": 0.4097,
+    "std": 0.6845,
+    "p10": 0.0,
+    "p90": 1.0,
+    "logistic_coefficient": 0.95247257,
+    "random_forest_importance": 0.06162767
+  },
+  "employment_years": {
+    "label": "Employment years",
+    "mean": 7.034,
+    "std": 5.8291,
+    "p10": 0.6,
+    "p90": 14.91,
+    "logistic_coefficient": -0.08628484,
+    "random_forest_importance": 0.0615498
+  },
+  "loan_amount": {
+    "label": "Loan amount",
+    "mean": 41944.6741,
+    "std": 13748.6855,
+    "p10": 24557.635,
+    "p90": 59555.754,
+    "logistic_coefficient": 3.433e-05,
+    "random_forest_importance": 0.07497401
+  },
+  "loan_term_months": {
+    "label": "Loan term",
+    "mean": 41.3,
+    "std": 15.7497,
+    "p10": 24.0,
+    "p90": 60.0,
+    "logistic_coefficient": 0.01259692,
+    "random_forest_importance": 0.01575943
+  },
+  "savings_balance": {
+    "label": "Savings balance",
+    "mean": 14797.0394,
+    "std": 8518.5521,
+    "p10": 5424.386,
+    "p90": 26174.843,
+    "logistic_coefficient": -6.046e-05,
+    "random_forest_importance": 0.12235593
+  },
+  "existing_loans": {
+    "label": "Existing loans",
+    "mean": 1.9077,
+    "std": 1.4608,
+    "p10": 0.0,
+    "p90": 4.0,
+    "logistic_coefficient": 0.3349311,
+    "random_forest_importance": 0.06367181
+  }
+}

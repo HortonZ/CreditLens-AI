@@ -1,0 +1,8 @@
+.venv/
+.matplotlib/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+.DS_Store
+Thumbs.db
